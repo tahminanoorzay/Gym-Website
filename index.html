@@ -9,7 +9,7 @@
   <body>
     <!-- Header and Navigation -->
 
-    <div>
+    <div id="headerSection">
       <h1>Vitality Hub</h1>
       <h3>Your Journey to Strength, Health & Wellness</h3>
       <h4>Navigation Menu</h4>
@@ -159,5 +159,209 @@
       />
     </div>
     <hr />
+
+    <!-- Trainers Section -->
+
+    <div id="trainersSection">
+      <h2>Meet Our Trainers</h2>
+      <img
+        src="Images/Jaxon Cross - strength and conditioning coach.png"
+        alt="Trainer 1"
+        height="150px"
+        width="150px"
+      />
+      <h4>Sarah Johnson</h4>
+      <p>Strength & Conditioning Coach</p>
+      <p>Specialized in weight training and athletic performance.</p>
+
+      <img
+        src="Images/Jaxon Cross - strength and conditioning coach.png"
+        alt="Trainer 1"
+        height="150px"
+        width="150px"
+      />
+      <h4>David Carter</h4>
+      <p>Nutrition & Wellness Specialist</p>
+      <p>Focused on nutrition planning and healthy lifestyle coaching.</p>
+      <img
+        src="Images/Jaxon Cross - strength and conditioning coach.png"
+        alt="Trainer 1"
+        height="150px"
+        width="150px"
+      />
+      <h4>Emily Smith</h4>
+      <p>Yoga & Flexibility Expert</p>
+      <p>Helping clients improve flexibility, posture, and mindfulness.</p>
+    </div>
+    <hr />
+
+    <!-- Membership Section -->
+
+    <div id="membershipSection">
+      <h2>Membership Plans</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Features</th>
+            <th>Basic</th>
+            <th>Premium</th>
+            <th>Elite</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Gym Access</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Group Classes</td>
+            <td>No</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Personal Trainer</td>
+            <td>No</td>
+            <td>2 Sessions</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Nutrition Plan</td>
+            <td>No</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Monthly Price</td>
+            <td>$25</td>
+            <td>$50</td>
+            <td>$90</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <hr />
+
+    <!-- Testimonials Section -->
+
+    <div id="testimonialsSection">
+      <h2>Testimonials</h2>
+      <quote
+        >Vitality Hub completely transformed my lifestyle. The trainers are
+        supportive and highly professional.
+      </quote>
+      <br />
+      <em>– Michael T.</em>
+      <br />
+      <br />
+      <quote
+        >I lost weight and gained confidence. Excellent environment and wellness
+        programs.
+      </quote>
+      <br />
+      <em>– Amanda R.</em>
+      <br />
+      <br />
+      <quote
+        >The yoga classes helped improve my flexibility and reduce stress.
+      </quote>
+      <br />
+      <em>– Sophia L.</em>
+    </div>
+    <hr />
+
+    <!-- Contact Section -->
+
+    <div id="contactSection">
+      <h2>Contact Us</h2>
+      <p>Complete the form below to join Vitality Hub.</p>
+      <form>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" required /><br /><br />
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+          /><br /><br />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" /><br /><br />
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" /><br /><br />
+          <label for="date">Date of Birth:</label>
+          <input type="date" id="date" name="date" /><br /><br />
+          <label for="workoutTime">Preferred Workout Time:</label>
+          <input type="time" id="workoutTime" name="workoutTime" /><br /><br />
+          <label for="fitnessReport">Upload Fitness Report</label>
+          <input
+            type="file"
+            id="fitnessReport"
+            name="fitnessReport"
+          /><br /><br />
+        </fieldset>
+        <fieldset>
+          <legend>Membership Preferences</legend>
+          <p>Choose Gender:</p>
+          <input type="radio" id="male" name="gender" value="male" />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="other" />
+          <label for="other">Other</label>
+          <br /><br />
+          <p>Select Interests:</p>
+          <input type="checkbox" id="gym" name="interests" value="gym" />
+          <label for="gym">Gym</label>
+          <input type="checkbox" id="yoga" name="interests" value="yoga" />
+          <label for="yoga">Yoga</label>
+          <input
+            type="checkbox"
+            id="nutrition"
+            name="interests"
+            value="nutrition"
+          />
+          <label for="nutrition">Nutrition</label>
+          <input type="checkbox" id="cardio" name="interests" value="cardio" />
+          <label for="cardio">Cardio</label>
+          <br />
+          <br />
+          <label for="membershipPlan">Membership Plan:</label>
+          <select id="membershipPlan">
+            <option>Basic</option>
+            <option>Primum</option>
+            <option>Elite</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>Additional Information</legend>
+          <p>Choose Gender:</p>
+          <label for="text">Health Goals:</label><br />
+          <textarea
+            name="text"
+            id="text"
+            rows="5"
+            cols="40"
+            placeholder="Write your goals here..."
+          ></textarea>
+        </fieldset>
+        <button>Register</button>
+        <button>Clear Form</button>
+      </form>
+    </div>
+    <hr />
+
+    <!-- Footer Section -->
+
+    <div id="footerSection">
+      <h6>Vitality Hub Fitness & Wellness Center</h6>
+      <p>Building healthier communities through fitness and wellness.</p>
+      <a href="#headerSection">Back to Top</a>
+      <p>© 2026 Vitality Hub. All Rights Reserved.</p>
+    </div>
   </body>
 </html>
